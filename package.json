@@ -1,0 +1,14 @@
+{
+  "name": "washmyride-backend",
+  "version": "1.0.0",
+  "description": "Wash My Ride booking backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "googleapis": "^126.0.1",
+    "cors": "^2.8.5"
+  }
+}
